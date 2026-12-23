@@ -33,8 +33,8 @@ export const PROJECTS: ProjectItem[] = [
     image: portfolioImg,
     stacks: ["TypeScript", "React", "Tailwind CSS","Gemini AI"],
     summary: "React, TypeSciprt를 이용하여 작업한 프로젝트입니다.",
-    githubUrl: "https://github.com",
-    demoUrl: "https://example.com",
+    githubUrl: "https://github.com/minsun0930/portfolio",
+    demoUrl: "https://ms-portfolio-dev.vercel.app/",
     detail: {
     overview: [
       'Figma로 UI/UX 레이아웃을 설계하고 React·TypeScript·Tailwind CSS로 구현한 단일 페이지 포트폴리오입니다.',
